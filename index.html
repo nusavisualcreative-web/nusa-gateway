@@ -1,0 +1,18 @@
+    <script>
+        function searchFlight() {
+            alert("Sedang mencari tiket termurah untuk Anda... Mohon tunggu!");
+        }
+
+        // Contoh fungsi untuk member
+        document.querySelector('.btn-gradient, button').onclick = function() {
+            searchFlight();
+        };
+
+        // Biar kartu bisa diklik
+        document.querySelectorAll('.glass').forEach(card => {
+            card.onclick = function() {
+                alert("Detail fitur ini khusus untuk Member Gold!");
+            };
+        });
+    </script>
+</body>
